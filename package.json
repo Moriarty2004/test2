@@ -1,0 +1,45 @@
+{
+  "name": "shreyansh-gupta-portfolio",
+  "version": "1.0.0",
+  "description": "Shreyansh Gupta's Software Engineer Portfolio - A modern, responsive portfolio showcasing web development and data analysis projects",
+  "main": "portfolio.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/portfolio.html",
+    "build": "npm run optimize-assets && npm run generate-sitemap",
+    "optimize-assets": "node scripts/optimize-assets.js",
+    "generate-sitemap": "node scripts/generate-sitemap.js",
+    "test": "echo \"No tests specified\" && exit 0",
+    "lint": "echo \"No linting configured\" && exit 0",
+    "deploy": "vercel --prod"
+  },
+  "keywords": [
+    "portfolio",
+    "software-engineer",
+    "web-developer",
+    "data-analyst",
+    "react",
+    "python",
+    "nodejs",
+    "responsive",
+    "modern"
+  ],
+  "author": "Shreyansh Gupta",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Moriarty2004/portfolio.git"
+  },
+  "homepage": "https://your-portfolio-url.com",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "sharp": "^0.32.6",
+    "imagemin": "^8.0.1",
+    "imagemin-mozjpeg": "^10.0.0",
+    "imagemin-pngquant": "^9.0.2",
+    "imagemin-svgo": "^3.0.2"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  }
+}

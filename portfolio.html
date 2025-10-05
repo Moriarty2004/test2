@@ -1,0 +1,2572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyansh Gupta - Software Engineer Portfolio | Web Developer & Data Analyst</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Shreyansh Gupta - Software Engineer specializing in web development, data analysis, and modern technologies. View my projects, skills, and professional journey.">
+    <meta name="keywords" content="Shreyansh Gupta, Software Engineer, Web Developer, Data Analyst, React, Python, Node.js, Portfolio, India">
+    <meta name="author" content="Shreyansh Gupta">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Shreyansh Gupta - Software Engineer Portfolio">
+    <meta property="og:description" content="Software Engineer specializing in web development, data analysis, and modern technologies.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://your-portfolio-url.com">
+    <meta property="og:image" content="src/shreyansh photo.jpg">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Shreyansh Gupta - Software Engineer Portfolio">
+    <meta name="twitter:description" content="Software Engineer specializing in web development, data analysis, and modern technologies.">
+    <meta name="twitter:image" content="src/shreyansh photo.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://your-portfolio-url.com">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="src/shreyansh photo.jpg" as="image">
+    <link rel="preload" href="https://cdn.tailwindcss.com" as="script">
+    
+    <!-- Performance Optimizations -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#6366f1">
+    <meta name="msapplication-TileColor" content="#6366f1">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🚀</text></svg>">
+    
+    <!-- Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Shreyansh Gupta",
+        "jobTitle": "Software Engineer",
+        "description": "Software Engineer specializing in web development and data analysis",
+        "url": "https://your-portfolio-url.com",
+        "sameAs": [
+            "https://github.com/Moriarty2004",
+            "https://www.linkedin.com/in/shreyagupta4"
+        ],
+        "knowsAbout": ["Web Development", "Data Analysis", "Python", "React", "Node.js"],
+        "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Shri Vaishnav Vidyapeeth Vishwavidyalaya"
+        }
+    }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/framer-motion@10.16.4/dist/framer-motion.js"></script>
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/marked@9.1.6/marked.min.js"></script>
+    <style>
+        @keyframes float1 {
+            0% { transform: translate3d(0, 0, 0) scale(1); }
+            50% { transform: translate3d(10%, -5%, 0) scale(1.1); }
+            100% { transform: translate3d(0, 0, 0) scale(1); }
+        }
+        @keyframes float2 {
+            0% { transform: translate3d(0, 0, 0) scale(1); }
+            50% { transform: translate3d(-8%, 6%, 0) scale(0.95); }
+            100% { transform: translate3d(0, 0, 0) scale(1); }
+        }
+        .float-anim-1 { animation: float1 16s ease-in-out infinite; }
+        .float-anim-2 { animation: float2 18s ease-in-out infinite; }
+        
+        /* Enhanced Animations */
+        @keyframes glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }
+            50% { box-shadow: 0 0 40px rgba(59, 130, 246, 0.8), 0 0 60px rgba(147, 51, 234, 0.6); }
+        }
+        
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { transform: scale(1); opacity: 0.5; }
+            50% { transform: scale(1.1); opacity: 0.8; }
+        }
+        
+        .glow-effect { animation: glow 3s ease-in-out infinite; }
+        
+        .shimmer-bg {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        
+        .pulse-glow { animation: pulse-glow 4s ease-in-out infinite; }
+        html { scroll-behavior: smooth; }
+        body { background-color: #0a0a0a; color: #fafafa; }
+        .glass {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+            backdrop-filter: blur(10px);
+        }
+        .neo-card {
+            border: 1px solid rgba(255,255,255,0.1);
+            box-shadow: 6px 6px 0 rgba(255,255,255,0.08);
+        }
+        .skill-bar { transition: width 1.2s ease; }
+        
+        /* Dark/Light mode transitions */
+        body, .glass, .neo-card, input, textarea, select {
+            transition: all 0.3s ease;
+        }
+        
+        /* Light mode styles */
+        body.light-mode {
+            background-color: #ffffff;
+            color: #0a0a0a;
+        }
+        
+        body.light-mode .glass {
+            background: rgba(0,0,0,0.06);
+            border: 1px solid rgba(0,0,0,0.12);
+        }
+        
+        body.light-mode .neo-card {
+            border: 1px solid rgba(0,0,0,0.1);
+            box-shadow: 6px 6px 0 rgba(0,0,0,0.08);
+        }
+        
+        /* Scroll animations */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s ease;
+        }
+        
+        .fade-in-up.animate {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .slide-in-left {
+            opacity: 0;
+            transform: translateX(-50px);
+            transition: all 0.8s ease;
+        }
+        
+        .slide-in-left.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .slide-in-right {
+            opacity: 0;
+            transform: translateX(50px);
+            transition: all 0.8s ease;
+        }
+        
+        .slide-in-right.animate {
+            opacity: 1;
+            transform: translateX(0);
+        }
+        
+        .zoom-in {
+            opacity: 0;
+            transform: scale(0.8);
+            transition: all 0.8s ease;
+        }
+        
+        .zoom-in.animate {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+        /* 3D Skill Icons */
+        .skill-icon-3d {
+            transform-style: preserve-3d;
+            transition: transform 0.6s ease;
+        }
+        
+        .skill-icon-3d:hover {
+            transform: rotateY(180deg) rotateX(10deg);
+        }
+        
+        /* Project Card - Smooth Fade Transition (No Text Reversal) */
+        .project-card {
+            position: relative;
+            height: 500px;
+            overflow: hidden;
+            border-radius: 1rem;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .project-card-front, .project-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 1rem;
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .project-card-front {
+            position: relative;
+            z-index: 1;
+        }
+        
+        .project-card-back {
+            position: absolute;
+            top: 0;
+            left: 0;
+            opacity: 0;
+            transform: translateY(100%);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem;
+            text-align: center;
+            z-index: 2;
+        }
+        
+        .project-card:hover .project-card-back {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .project-card:hover .project-card-front {
+            transform: translateY(-100%);
+        }
+        
+        /* Alternative approach: Use opacity transition instead of 3D flip */
+        .project-card-alt .project-card-front,
+        .project-card-alt .project-card-back {
+            transition: opacity 0.5s ease, transform 0.5s ease;
+        }
+        
+        .project-card-alt:hover .project-card-front {
+            opacity: 0;
+            transform: scale(0.9);
+        }
+        
+        .project-card-alt:hover .project-card-back {
+            opacity: 1;
+            transform: scale(1);
+        }
+        
+
+        
+        /* Enhanced hover effects */
+        .project-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+        }
+        
+        .project-card img {
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .project-card:hover img {
+            transform: scale(1.1);
+        }
+        
+
+        
+        /* Mobile-friendly project card interactions */
+        @media (max-width: 768px) {
+            .project-card .project-card-back {
+                opacity: 0;
+                transform: translateY(100%);
+            }
+            
+            .project-card .project-card-front {
+                transform: translateY(0);
+            }
+            
+            /* On mobile, use click instead of hover */
+            .project-card.mobile-active .project-card-back {
+                opacity: 1;
+                transform: translateY(0);
+            }
+            
+            .project-card.mobile-active .project-card-front {
+                transform: translateY(-100%);
+            }
+        }
+        
+        /* Visual indicators for interactive cards */
+        .project-card {
+            cursor: pointer;
+        }
+        
+        .project-card::before {
+            content: '👆 Hover or tap to see details';
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 12px;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            z-index: 10;
+            pointer-events: none;
+        }
+        
+        .project-card:hover::before {
+            opacity: 1;
+        }
+        
+        /* Ensure project cards have proper height */
+        .project-card {
+            min-height: 500px;
+            position: relative;
+        }
+        
+        /* Fallback for browsers without 3D support */
+        @supports not (transform-style: preserve-3d) {
+            .project-card-inner {
+                transform-style: flat;
+            }
+            
+            .project-card:hover .project-card-front {
+                opacity: 0;
+            }
+            
+            .project-card:hover .project-card-back {
+                opacity: 1;
+                position: relative;
+                transform: none;
+            }
+            
+            .project-card-back {
+                transform: none;
+                position: relative;
+                opacity: 0;
+                transition: opacity 0.5s ease;
+            }
+        }
+        
+        /* Enhanced visual feedback */
+        .project-card-front, .project-card-back {
+            transition: all 0.3s ease;
+        }
+        
+        .project-card:hover .project-card-front {
+            filter: brightness(0.8);
+        }
+        
+        /* Visual state indicators */
+        .project-card.flipped .project-card-inner {
+            transform: rotateY(180deg);
+        }
+        
+        .project-card:not(.flipped) .project-card-inner {
+            transform: rotateY(0deg);
+        }
+        
+        /* Loading state for project cards */
+        .project-card.loading {
+            opacity: 0.7;
+            pointer-events: none;
+        }
+        
+        .project-card.loading::after {
+            content: '🔄 Loading...';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(0, 0, 0, 0.8);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 20px;
+            z-index: 100;
+        }
+        
+        /* Back to top button */
+        .back-to-top {
+            position: fixed;
+            bottom: 2rem;
+            right: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+        
+        .back-to-top.show {
+            opacity: 1;
+            visibility: visible;
+        }
+        
+        /* Chatbot widget */
+        .chatbot-widget {
+            position: fixed;
+            bottom: 2rem;
+            left: 2rem;
+            z-index: 1000;
+        }
+        
+        .chatbot-toggle {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .chatbot-toggle:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 25px rgba(0,0,0,0.4);
+        }
+        
+        /* Alert styles */
+        .alert {
+            position: fixed;
+            top: 2rem;
+            right: 2rem;
+            padding: 1rem 1.5rem;
+            border-radius: 0.5rem;
+            color: white;
+            font-weight: 500;
+            z-index: 1001;
+            transform: translateX(100%);
+            transition: transform 0.3s ease;
+        }
+        
+        .alert.show {
+            transform: translateX(0);
+        }
+        
+        .alert.success {
+            background: #10b981;
+        }
+        
+        .alert.error {
+            background: #ef4444;
+        }
+        
+        /* Fun Facts Section */
+        .counter-display {
+            transition: all 0.3s ease;
+        }
+        
+        .counter-display:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+        }
+        
+        /* Testimonial Carousel */
+        .testimonial-carousel {
+            position: relative;
+        }
+        
+        .testimonial-track {
+            width: 300%;
+        }
+        
+        .testimonial-slide {
+            width: 33.333%;
+        }
+        
+        .carousel-dot.active {
+            background-color: #8b5cf6;
+        }
+        
+        .carousel-nav {
+            opacity: 0.7;
+            transition: all 0.3s ease;
+        }
+        
+        .carousel-nav:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        
+        /* Timeline Styles */
+        .timeline-line {
+            background: linear-gradient(to bottom, #6366f1, #8b5cf6, #ec4899);
+        }
+        
+        .timeline-dot {
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-item:hover .timeline-dot {
+            transform: scale(1.3);
+            box-shadow: 0 0 20px rgba(99, 102, 241, 0.6);
+        }
+        
+        .timeline-content {
+            transition: all 0.3s ease;
+        }
+        
+        .timeline-item:hover .timeline-content {
+            transform: translateX(10px);
+        }
+        
+        /* Logo Easter Egg */
+        .logo-easter-egg {
+            animation: logoSpin 0.6s ease-in-out;
+        }
+        
+        @keyframes logoSpin {
+            0% { transform: rotate(0deg) scale(1); }
+            50% { transform: rotate(180deg) scale(1.2); }
+            100% { transform: rotate(360deg) scale(1); }
+        }
+        
+        /* Responsive Design Enhancements */
+        @media (max-width: 768px) {
+            .testimonial-track {
+                width: 400%;
+            }
+            
+            .testimonial-slide {
+                width: 25%;
+            }
+            
+            .timeline-item {
+                padding-left: 16px;
+            }
+            
+            .timeline-line {
+                left: 6px;
+            }
+            
+            .timeline-dot {
+                left: 4px;
+            }
+        }
+        
+        @media (max-width: 640px) {
+            .testimonial-track {
+                width: 600%;
+            }
+            
+            .testimonial-slide {
+                width: 16.666%;
+            }
+            
+            .carousel-nav {
+                display: none;
+            }
+        }
+        
+        /* Performance Optimizations */
+        .will-change-transform {
+            will-change: transform;
+        }
+        
+        .will-change-opacity {
+            will-change: opacity;
+        }
+        
+        /* About: avatar ring + hover glow */
+        .avatar-ring {
+            position: relative;
+            border-radius: 9999px;
+            padding: 6px;
+            background: conic-gradient(from 0deg, #6366f1, #a855f7, #ec4899, #22d3ee, #6366f1);
+            animation: avatar-rotate 8s linear infinite;
+            box-shadow: 0 0 30px rgba(99,102,241,0.25), 0 0 60px rgba(168,85,247,0.15);
+        }
+        @keyframes avatar-rotate {
+            0% { filter: hue-rotate(0deg); }
+            100% { filter: hue-rotate(360deg); }
+        }
+        .avatar-img {
+            border-radius: 9999px;
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease, box-shadow 0.5s ease;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+        }
+        .avatar-wrapper:hover .avatar-img {
+            transform: scale(1.04);
+            box-shadow: 0 15px 40px rgba(99,102,241,0.35), 0 20px 60px rgba(236,72,153,0.2);
+        }
+        .about-floating {
+            position: absolute;
+            border-radius: 9999px;
+            filter: blur(8px);
+            opacity: 0.6;
+            animation: floaty 10s ease-in-out infinite;
+        }
+        @keyframes floaty {
+            0%, 100% { transform: translate3d(0,0,0); }
+            50% { transform: translate3d(12px,-10px,0); }
+        }
+        
+        /* About 3D avatar container + glow ring */
+        .avatar-3d-ring {
+            position: relative;
+            width: 16rem;
+            height: 16rem;
+            border-radius: 9999px;
+            padding: 8px;
+            background: conic-gradient(from 0deg, rgba(99,102,241,0.6), rgba(168,85,247,0.6), rgba(236,72,153,0.6), rgba(34,211,238,0.6), rgba(99,102,241,0.6));
+            animation: avatar-rotate 12s linear infinite;
+            box-shadow: 0 0 40px rgba(99,102,241,0.25), 0 0 80px rgba(168,85,247,0.15);
+            transition: transform 0.45s ease, box-shadow 0.45s ease;
+            will-change: transform;
+        }
+        @media (min-width: 768px) {
+            .avatar-3d-ring { width: 18rem; height: 18rem; }
+        }
+        .avatar-3d-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 9999px;
+            background: rgba(255,255,255,0.04);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(255,255,255,0.1);
+            overflow: hidden;
+        }
+        .avatar-hover:hover .avatar-3d-ring {
+            transform: translateY(-6px) scale(1.04);
+            box-shadow: 0 10px 50px rgba(99,102,241,0.35), 0 20px 70px rgba(168,85,247,0.25);
+        }
+        .avatar-3d-canvas {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
+        
+        /* Brain draw card */
+        .brain-card {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 1rem;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+            transition: transform 0.4s ease, box-shadow 0.4s ease;
+        }
+        .brain-card:hover {
+            transform: translateY(-6px) scale(1.02);
+            box-shadow: 0 30px 80px rgba(79,70,229,0.35);
+        }
+        .brain-path {
+            stroke-dasharray: 650;
+            stroke-dashoffset: 650;
+            animation: brain-draw 2.4s ease forwards;
+        }
+        @keyframes brain-draw {
+            to { stroke-dashoffset: 0; }
+        }
+    </style>
+    <script>
+      // Enhanced theme management with smooth transitions
+      (function() {
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        
+        function setTheme(isDark) {
+          if (isDark) {
+            document.documentElement.classList.add('dark');
+            document.body.classList.remove('light-mode');
+            document.body.style.backgroundColor = '#0a0a0a';
+            document.body.style.color = '#fafafa';
+          } else {
+            document.documentElement.classList.remove('dark');
+            document.body.classList.add('light-mode');
+            document.body.style.backgroundColor = '#ffffff';
+            document.body.style.color = '#0a0a0a';
+          }
+        }
+        
+        if (stored === 'dark' || (!stored && prefersDark)) {
+          setTheme(true);
+        } else {
+          setTheme(false);
+        }
+        
+        // Store the function globally for theme toggle
+        window.setTheme = setTheme;
+      })();
+    </script>
+</head>
+<body class="min-h-screen">
+    <div id="tsparticles" class="pointer-events-none fixed inset-0 -z-10"></div>
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 backdrop-blur bg-black/60 border-b border-neutral-800">
+        <nav class="max-w-6xl mx-auto px-4 py-3">
+            <div class="flex items-center justify-between">
+                <a href="#home" id="logo" class="font-semibold tracking-tight text-lg cursor-pointer transition-all duration-300 hover:scale-105">Shreyansh Gupta</a>
+                <ul class="hidden md:flex items-center gap-6 text-sm">
+                    <li><a href="#home" class="text-neutral-300 hover:text-white transition-colors">Home</a></li>
+                    <li><a href="#about" class="text-neutral-300 hover:text-white transition-colors">About</a></li>
+                    <li><a href="#fun-facts" class="text-neutral-300 hover:text-white transition-colors">Fun Facts</a></li>
+                    <li><a href="#skills" class="text-neutral-300 hover:text-white transition-colors">Skills</a></li>
+                    <li><a href="#projects" class="text-neutral-300 hover:text-white transition-colors">Projects</a></li>
+                    <li><a href="#testimonials" class="text-neutral-300 hover:text-white transition-colors">Testimonials</a></li>
+                    <li><a href="#blog" class="text-neutral-300 hover:text-white transition-colors">Blog</a></li>
+                    <li><a href="#experience" class="text-neutral-300 hover:text-white transition-colors">Experience</a></li>
+                    <li><a href="#contact" class="text-neutral-300 hover:text-white transition-colors">Contact</a></li>
+                </ul>
+                <button id="themeToggle" class="ml-4 px-3 py-1.5 rounded-md border border-neutral-700 text-sm text-neutral-200 hover:border-neutral-500 flex items-center gap-2" aria-label="Toggle theme" title="Toggle theme"><span id="themeIcon">🌙</span><span class="hidden sm:inline">Theme</span></button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-4">
+        <!-- Hero Section -->
+        <section id="home" class="relative overflow-hidden py-24 md:py-32 fade-in-up">
+            <div class="pointer-events-none absolute inset-0 -z-10">
+                <div class="float-anim-1 absolute -top-24 -left-24 h-72 w-72 rounded-full bg-indigo-500/30 blur-3xl"></div>
+                <div class="float-anim-2 absolute -bottom-24 -right-24 h-80 w-80 rounded-full bg-purple-500/30 blur-3xl"></div>
+                <div class="absolute top-1/4 right-1/4 w-40 h-40 bg-pink-500/20 rounded-full blur-2xl animate-pulse"></div>
+                <div class="absolute bottom-1/4 left-1/4 w-32 h-32 bg-yellow-500/20 rounded-full blur-2xl animate-bounce"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-gradient-to-r from-blue-500/10 to-purple-500/10 rounded-full blur-3xl animate-spin" style="animation-duration: 25s;"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <p class="text-sm uppercase tracking-widest text-blue-400 font-medium">🚀 Software Engineer</p>
+                    <h1 class="mt-2 text-4xl md:text-6xl font-bold tracking-tight bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Shreyansh Gupta</h1>
+                    <p class="mt-4 text-neutral-300 max-w-prose text-lg">
+                        <span id="typing-text"></span><span class="animate-pulse text-purple-400">|</span>
+                    </p>
+                    <div class="mt-8 flex flex-wrap gap-4">
+                        <a href="https://drive.google.com/file/d/14QBGPPmjQJOp5K3oEy6zMlgzj4C44i2H/view" target="_blank" class="px-6 py-3 rounded-xl bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold hover:from-blue-600 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 hover:shadow-lg shadow-blue-500/25">
+                            📄 View Resume
+                        </a>
+                        <a href="https://github.com/Moriarty2004" target="_blank" class="px-6 py-3 rounded-xl border-2 border-purple-500 text-purple-300 font-semibold hover:bg-purple-500 hover:text-white transition-all duration-300 transform hover:scale-105">
+                            🐙 GitHub
+                        </a>
+                        <a href="#contact" class="px-6 py-3 rounded-xl bg-gradient-to-r from-green-500 to-blue-600 text-white font-semibold hover:from-green-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105 hover:shadow-lg shadow-green-500/25">
+                            💬 Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="aspect-square rounded-2xl overflow-hidden border border-neutral-800">
+                    <img src="src/shreyansh photo.jpg" alt="Shreyansh Gupta" class="w-full h-full object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-24 md:py-32 border-t border-neutral-900 relative overflow-hidden fade-in-up">
+            <div class="absolute inset-0 -z-10">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-indigo-600/10 via-purple-600/10 to-pink-600/10"></div>
+                <div class="absolute top-24 right-10 w-28 h-28 bg-blue-400/20 rounded-full blur-2xl animate-pulse"></div>
+                <div class="absolute bottom-24 left-10 w-36 h-36 bg-green-400/20 rounded-full blur-2xl animate-bounce"></div>
+                <div class="absolute top-1/2 right-1/2 transform translate-x-1/2 -translate-y-1/2 w-40 h-40 bg-yellow-400/15 rounded-full blur-2xl animate-spin" style="animation-duration: 18s;"></div>
+            </div>
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-12 bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">About Me</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="relative flex justify-center md:justify-start slide-in-left">
+                        <div class="absolute -top-6 -left-6 w-16 h-16 bg-indigo-500/25 about-floating" style="animation-duration: 14s;"></div>
+                        <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-purple-500/25 about-floating" style="animation-duration: 18s;"></div>
+                        <div class="absolute top-1/2 -right-8 w-10 h-10 bg-pink-500/25 about-floating" style="animation-duration: 12s;"></div>
+                        <div class="brain-card w-72 md:w-80 p-4">
+                            <img src="src/brain.jpg" alt="Brain illustration" class="w-full h-auto rounded-lg object-cover"/>
+                            <div class="mt-4 text-neutral-300 text-sm">Curiosity, problem solving, and creativity drive my engineering journey.</div>
+                        </div>
+                    </div>
+                    <div class="space-y-6 slide-in-right">
+                        <div class="text-neutral-300 space-y-6 leading-relaxed">
+                            <p class="text-lg leading-relaxed">
+                                I'm a passionate <span class="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent font-semibold">Software Engineer</span> with a strong foundation in <span class="bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent font-semibold">Computer Science and Engineering</span>.
+                                I love building modern web applications and exploring new technologies to create innovative solutions that make a real impact.
+                            </p>
+                            <p class="text-lg leading-relaxed">
+                                My journey in tech started with a curiosity for how things work, and now I'm focused on creating <span class="bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent font-semibold">user-friendly, performant applications</span> that solve real-world problems and enhance people's lives.
+                            </p>
+                            <p class="text-lg leading-relaxed">
+                                When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing knowledge with the developer community. I believe in <span class="bg-gradient-to-r from-pink-400 to-purple-400 bg-clip-text text-transparent font-semibold">continuous learning</span> and pushing the boundaries of what's possible.
+                            </p>
+                        </div>
+                        <div class="space-y-4">
+                            <h3 class="text-lg font-medium text-white flex items-center gap-2">
+                                <span class="text-2xl">🎓</span>
+                                <span>Education</span>
+                            </h3>
+                            <div class="grid gap-4">
+                                <div class="glass p-5 rounded-xl border border-white/10 bg-white/5 backdrop-blur-md">
+                                    <div class="flex items-start gap-4">
+                                        <div class="h-10 w-10 rounded-xl flex items-center justify-center bg-gradient-to-br from-indigo-500/30 to-purple-500/30 border border-white/10">🎓</div>
+                                        <div>
+                                            <h4 class="font-semibold text-white">B.Tech (Computer Science & Engineering)</h4>
+                                            <p class="text-neutral-300 text-sm">Shri Vaishnav Vidyapeeth Vishwavidyalaya</p>
+                                            <p class="text-neutral-400 text-sm">2026 • CGPA: 7.5</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="glass p-5 rounded-xl border border-white/10 bg-white/5 backdrop-blur-md">
+                                    <div class="flex items-start gap-4">
+                                        <div class="h-10 w-10 rounded-xl flex items-center justify-center bg-gradient-to-br from-green-500/30 to-emerald-500/30 border border-white/10">📘</div>
+                                        <div>
+                                            <h4 class="font-semibold text-white">XII (PCM)</h4>
+                                            <p class="text-neutral-300 text-sm">St. Paul H.S. School, Indore</p>
+                                            <p class="text-neutral-400 text-sm">Percentage: 62%</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="glass p-5 rounded-xl border border-white/10 bg-white/5 backdrop-blur-md">
+                                    <div class="flex items-start gap-4">
+                                        <div class="h-10 w-10 rounded-xl flex items-center justify-center bg-gradient-to-br from-pink-500/30 to-purple-500/30 border border-white/10">📗</div>
+                                        <div>
+                                            <h4 class="font-semibold text-white">X (CBSE)</h4>
+                                            <p class="text-neutral-300 text-sm">St. Paul H.S. School, Indore</p>
+                                            <p class="text-neutral-400 text-sm">Percentage: 70.2%</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fun Facts Section -->
+        <section id="fun-facts" class="py-24 md:py-32 border-t border-neutral-900 fade-in-up relative overflow-hidden">
+            <!-- Dynamic Background -->
+            <div class="absolute inset-0 -z-10">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-cyan-600/15 via-blue-600/15 to-indigo-600/15"></div>
+                <div class="absolute top-10 left-1/4 w-24 h-24 bg-cyan-400/25 rounded-full blur-2xl animate-pulse"></div>
+                <div class="absolute bottom-10 right-1/4 w-32 h-32 bg-blue-400/25 rounded-full blur-2xl animate-bounce"></div>
+                <div class="absolute top-1/3 right-1/3 w-20 h-20 bg-indigo-400/20 rounded-full blur-2xl animate-spin" style="animation-duration: 16s;"></div>
+            </div>
+            
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-4 bg-gradient-to-r from-cyan-400 via-blue-400 to-indigo-400 bg-clip-text text-transparent">Fun Facts & Achievements</h2>
+                <p class="text-center text-neutral-300 mb-12 max-w-2xl mx-auto">Some interesting numbers from my coding journey</p>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                    <div class="text-center group">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-r from-indigo-500/20 to-purple-500/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative text-5xl font-bold text-indigo-400 mb-3 counter-display group-hover:text-indigo-300 transition-colors" data-target="25">0</div>
+                        </div>
+                        <p class="text-neutral-300 font-medium">🚀 Projects Completed</p>
+                        <p class="text-neutral-500 text-sm mt-1">From web apps to data analysis</p>
+                    </div>
+                    
+                    <div class="text-center group">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-r from-green-500/20 to-emerald-500/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative text-5xl font-bold text-green-400 mb-3 counter-display group-hover:text-green-300 transition-colors" data-target="1500">0</div>
+                        </div>
+                        <p class="text-neutral-300 font-medium">⏰ Hours Coded</p>
+                        <p class="text-neutral-500 text-sm mt-1">And counting every day</p>
+                    </div>
+                    
+                    <div class="text-center group">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-r from-purple-500/20 to-pink-500/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative text-5xl font-bold text-purple-400 mb-3 counter-display group-hover:text-purple-300 transition-colors" data-target="8">0</div>
+                        </div>
+                        <p class="text-neutral-300 font-medium">☕ Cups of Coffee</p>
+                        <p class="text-neutral-500 text-sm mt-1">Fuel for late-night coding</p>
+                    </div>
+                    
+                    <div class="text-center group">
+                        <div class="relative">
+                            <div class="absolute inset-0 bg-gradient-to-r from-pink-500/20 to-red-500/20 rounded-full blur-xl group-hover:blur-2xl transition-all duration-500"></div>
+                            <div class="relative text-5xl font-bold text-pink-400 mb-3 counter-display group-hover:text-pink-300 transition-colors" data-target="99">0</div>
+                        </div>
+                        <p class="text-neutral-300 font-medium">💡 Ideas Generated</p>
+                        <p class="text-neutral-500 text-sm mt-1">Innovation never stops</p>
+                    </div>
+                </div>
+                
+                <!-- Additional Fun Facts -->
+                <div class="mt-16 grid md:grid-cols-3 gap-6">
+                    <div class="bg-gradient-to-br from-yellow-900/30 to-orange-900/30 rounded-xl p-6 border border-yellow-500/30 text-center hover:border-yellow-400/60 transition-all duration-300 hover:scale-105">
+                        <div class="text-3xl mb-3">🎯</div>
+                        <h3 class="font-semibold text-white mb-2">Goal Oriented</h3>
+                        <p class="text-neutral-300 text-sm">Setting ambitious targets and achieving them step by step</p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-teal-900/30 to-cyan-900/30 rounded-xl p-6 border border-teal-500/30 text-center hover:border-teal-400/60 transition-all duration-300 hover:scale-105">
+                        <div class="text-3xl mb-3">🌱</div>
+                        <h3 class="font-semibold text-white mb-2">Always Learning</h3>
+                        <p class="text-neutral-300 text-sm">Embracing new technologies and staying updated with trends</p>
+                    </div>
+                    
+                    <div class="bg-gradient-to-br from-rose-900/30 to-pink-900/30 rounded-xl p-6 border border-rose-500/30 text-center hover:border-rose-400/60 transition-all duration-300 hover:scale-105">
+                        <div class="text-3xl mb-3">💡</div>
+                        <h3 class="font-semibold text-white mb-2">Creative Problem Solver</h3>
+                        <p class="text-neutral-500 text-sm">Finding innovative solutions to complex challenges</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-24 md:py-32 border-t border-neutral-900 zoom-in relative overflow-hidden">
+            <!-- Dynamic Background -->
+            <div class="absolute inset-0 -z-10">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-yellow-600/10 via-orange-600/10 to-red-600/10"></div>
+                <div class="absolute top-10 left-10 w-28 h-28 bg-orange-400/20 rounded-full blur-2xl animate-pulse"></div>
+                <div class="absolute bottom-10 right-10 w-36 h-36 bg-red-400/20 rounded-full blur-2xl animate-bounce"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-56 h-56 bg-yellow-400/15 rounded-full blur-2xl animate-spin" style="animation-duration: 22s;"></div>
+            </div>
+            
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-4 bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 bg-clip-text text-transparent">Skills & Technologies</h2>
+                <p class="text-center text-neutral-300 mb-12 max-w-2xl mx-auto">Mastering the tools and technologies that power modern software development</p>
+                
+                <div class="grid lg:grid-cols-2 gap-8">
+              <div class="bg-gradient-to-br from-blue-900/40 to-purple-900/40 rounded-2xl p-8 border border-blue-500/30 hover:border-blue-400/60 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/25">
+                <h3 class="font-bold text-xl mb-6 flex items-center gap-3 text-blue-300">
+                  <span class="text-3xl skill-icon-3d">💻</span> Programming Languages
+                </h3>
+                <div class="space-y-6">
+                  <div>
+                    <div class="flex items-center justify-between text-sm mb-2">
+                      <span class="text-white font-medium">C Programming</span>
+                      <span class="text-blue-300 font-bold">85%</span>
+                    </div>
+                    <div class="h-3 bg-neutral-800/50 rounded-full overflow-hidden border border-blue-500/30">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-purple-600 skill-bar rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-target="85"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between text-sm mb-2">
+                      <span class="text-white font-medium">C++</span>
+                      <span class="text-blue-300 font-bold">80%</span>
+                    </div>
+                    <div class="h-3 bg-neutral-800/50 rounded-full overflow-hidden border border-blue-500/30">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-purple-600 skill-bar rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-target="80"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between text-sm mb-2">
+                      <span class="text-white font-medium">Java</span>
+                      <span class="text-blue-300 font-bold">75%</span>
+                    </div>
+                    <div class="h-3 bg-neutral-800/50 rounded-full overflow-hidden border border-blue-500/30">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-purple-600 skill-bar rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-target="75"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between text-sm mb-2">
+                      <span class="text-white font-medium">JavaScript</span>
+                      <span class="text-blue-300 font-bold">70%</span>
+                    </div>
+                    <div class="h-3 bg-neutral-800/50 rounded-full overflow-hidden border border-blue-500/30">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-purple-600 skill-bar rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-target="70"></div>
+                    </div>
+                  </div>
+                  <div>
+                    <div class="flex items-center justify-between text-sm mb-2">
+                      <span class="text-white font-medium">Python</span>
+                      <span class="text-blue-300 font-bold">65%</span>
+                    </div>
+                    <div class="h-3 bg-neutral-800/50 rounded-full overflow-hidden border border-blue-500/30">
+                      <div class="h-full bg-gradient-to-r from-blue-500 to-purple-600 skill-bar rounded-full transition-all duration-1000 ease-out" style="width: 0%" data-target="65"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="bg-gradient-to-br from-green-900/40 to-blue-900/40 rounded-2xl p-8 border border-green-500/30 hover:border-green-400/60 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-green-500/25">
+                <h3 class="font-bold text-xl mb-6 flex items-center gap-3 text-green-300">
+                  <span class="text-3xl skill-icon-3d">🌐</span> Web Technologies & Tools
+                </h3>
+                <div class="grid grid-cols-2 gap-4">
+                  <div class="px-4 py-3 rounded-xl border border-blue-500/30 bg-blue-500/10 text-sm text-blue-300 hover:bg-blue-500/20 transition-all duration-300 hover:scale-105 font-medium">HTML5</div>
+                  <div class="px-4 py-3 rounded-xl border border-green-500/30 bg-green-500/10 text-sm text-green-300 hover:bg-green-500/20 transition-all duration-300 hover:scale-105 font-medium">CSS3</div>
+                  <div class="px-4 py-3 rounded-xl border border-yellow-500/30 bg-yellow-500/10 text-sm text-yellow-300 hover:bg-yellow-500/20 transition-all duration-300 hover:scale-105 font-medium">JavaScript</div>
+                  <div class="px-4 py-3 rounded-xl border border-purple-500/30 bg-purple-500/10 text-sm text-purple-300 hover:bg-purple-500/20 transition-all duration-300 hover:scale-105 font-medium">Node.js</div>
+                  <div class="px-4 py-3 rounded-xl border border-indigo-500/30 bg-indigo-500/10 text-sm text-indigo-300 hover:bg-indigo-500/20 transition-all duration-300 hover:scale-105 font-medium">Express.js</div>
+                  <div class="px-4 py-3 rounded-xl border border-pink-500/30 bg-pink-500/10 text-sm text-pink-300 hover:bg-pink-500/20 transition-all duration-300 hover:scale-105 font-medium">Git</div>
+                  <div class="px-4 py-3 rounded-xl border border-orange-500/30 bg-orange-500/10 text-sm text-orange-300 hover:bg-orange-500/20 transition-all duration-300 hover:scale-105 font-medium">GitHub</div>
+                  <div class="px-4 py-3 rounded-xl border border-red-500/30 bg-red-500/10 text-sm text-red-300 hover:bg-red-500/20 transition-all duration-300 hover:scale-105 font-medium">REST APIs</div>
+                  <div class="px-4 py-3 rounded-xl border border-teal-500/30 bg-teal-500/10 text-sm text-teal-300 hover:bg-teal-500/20 transition-all duration-300 hover:scale-105 font-medium">DBMS</div>
+                  <div class="px-4 py-3 rounded-xl border border-cyan-500/30 bg-cyan-500/10 text-sm text-cyan-300 hover:bg-cyan-500/20 transition-all duration-300 hover:scale-105 font-medium">MongoDB</div>
+                  <div class="px-4 py-3 rounded-xl border border-emerald-500/30 bg-emerald-500/10 text-sm text-emerald-300 hover:bg-emerald-500/20 transition-all duration-300 hover:scale-105 font-medium">PostgreSQL</div>
+                  <div class="px-4 py-3 rounded-xl border border-violet-500/30 bg-violet-500/10 text-sm text-violet-300 hover:bg-violet-500/20 transition-all duration-300 hover:scale-105 font-medium">React.js</div>
+                </div>
+              </div>
+              
+              <!-- Data Science & AI Section -->
+              <div class="bg-gradient-to-br from-purple-900/40 to-pink-900/40 rounded-2xl p-8 border border-purple-500/30 hover:border-purple-400/60 transition-all duration-300 hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25 md:col-span-2">
+                <h3 class="font-bold text-xl mb-6 flex items-center gap-3 text-purple-300 text-center justify-center">
+                  <span class="text-3xl skill-icon-3d">🤖</span> Data Science & AI
+                </h3>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                  <div class="px-4 py-3 rounded-xl border border-purple-500/30 bg-purple-500/10 text-sm text-purple-300 hover:bg-purple-500/20 transition-all duration-300 hover:scale-105 font-medium">Python</div>
+                  <div class="px-4 py-3 rounded-xl border border-pink-500/30 bg-pink-500/10 text-sm text-pink-300 hover:bg-pink-500/20 transition-all duration-300 hover:scale-105 font-medium">Pandas</div>
+                  <div class="px-4 py-3 rounded-xl border border-indigo-500/30 bg-indigo-500/10 text-sm text-indigo-300 hover:bg-indigo-500/20 transition-all duration-300 hover:scale-105 font-medium">NumPy</div>
+                  <div class="px-4 py-3 rounded-xl border border-blue-500/30 bg-blue-500/10 text-sm text-blue-300 hover:bg-blue-500/20 transition-all duration-300 hover:scale-105 font-medium">Matplotlib</div>
+                  <div class="px-4 py-3 rounded-xl border border-green-500/30 bg-green-500/10 text-sm text-green-300 hover:bg-green-500/20 transition-all duration-300 hover:scale-105 font-medium">Seaborn</div>
+                  <div class="px-4 py-3 rounded-xl border border-yellow-500/30 bg-yellow-500/10 text-sm text-yellow-300 hover:bg-yellow-500/20 transition-all duration-300 hover:scale-105 font-medium">Scikit-learn</div>
+                  <div class="px-4 py-3 rounded-xl border border-orange-500/30 bg-orange-500/10 text-sm text-orange-300 hover:bg-orange-500/20 transition-all duration-300 hover:scale-105 font-medium">TensorFlow</div>
+                  <div class="px-4 py-3 rounded-xl border border-red-500/30 bg-red-500/10 text-sm text-red-300 hover:bg-red-500/20 transition-all duration-300 hover:scale-105 font-medium">OpenAI API</div>
+                </div>
+              </div>
+            </div>
+        </section>
+
+                <!-- Projects Section -->
+        <section id="projects" class="py-24 md:py-32 border-t border-neutral-900 fade-in-up relative overflow-hidden">
+            <!-- Dynamic Background -->
+            <div class="absolute inset-0 -z-10">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-blue-600/20 via-purple-600/20 to-pink-600/20"></div>
+                <div class="absolute top-20 left-10 w-32 h-32 bg-yellow-400/30 rounded-full blur-3xl animate-pulse"></div>
+                <div class="absolute bottom-20 right-10 w-40 h-40 bg-green-400/30 rounded-full blur-3xl animate-bounce"></div>
+                <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-indigo-400/20 rounded-full blur-3xl animate-spin" style="animation-duration: 20s;"></div>
+            </div>
+            
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-4 bg-gradient-to-r from-blue-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Featured Projects</h2>
+                <p class="text-center text-neutral-300 mb-12 max-w-2xl mx-auto">Explore my latest work showcasing web development, data analysis, and innovative solutions</p>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Project 1 -->
+                    <div class="project-card group bg-gradient-to-br from-blue-900/40 to-purple-900/40 rounded-2xl overflow-hidden border border-blue-500/30 hover:border-blue-400/60 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-blue-500/25">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="aspect-video overflow-hidden relative">
+                                    <img src="src/pdf.jpeg" alt="PDF to Short Notes Converter" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4">
+                                        <span class="px-3 py-1 bg-blue-500 text-white text-xs rounded-full font-medium">Featured</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-blue-300 transition-colors">PDF to Short Notes Converter</h3>
+                                    <p class="text-neutral-300 mb-4 leading-relaxed">
+                                        An intelligent AI-powered tool that transforms lengthy PDFs into concise, organized notes. Perfect for students and researchers.
+                                    </p>
+                                    <div class="mb-4">
+                                        <h4 class="text-sm font-medium text-blue-300 mb-3">Tech Stack:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 text-xs rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">Python</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-green-500/20 text-green-300 border border-green-500/30">Flask</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">HTML/CSS</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">JavaScript</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-sm text-blue-300">✨ Hover for details</span>
+                                        <div class="w-8 h-8 bg-blue-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                            <span class="text-white text-sm">→</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <div class="text-center h-full flex flex-col justify-center">
+                                    <h3 class="text-2xl font-bold mb-6 text-white">PDF to Short Notes Converter</h3>
+                                    <p class="text-white/90 mb-8 text-lg leading-relaxed">
+                                        Revolutionizing how students and professionals process information. This AI-powered tool extracts key points, creates summaries, and organizes content for better learning outcomes.
+                                    </p>
+                                    <div class="space-y-4">
+                                        <a href="#" class="block w-full px-6 py-3 bg-gradient-to-r from-blue-500 to-purple-600 text-white font-semibold rounded-xl hover:from-blue-600 hover:to-purple-700 transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+                                            <span class="flex items-center justify-center gap-2">
+                                                <span>🐙</span>
+                                                <span>View on GitHub</span>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="block w-full px-6 py-3 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-purple-900 transition-all duration-300 transform hover:scale-105">
+                                            <span class="flex items-center justify-center gap-2">
+                                                <span>🚀</span>
+                                                <span>Live Demo</span>
+                                            </span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card group bg-gradient-to-br from-green-900/40 to-blue-900/40 rounded-2xl overflow-hidden border border-green-500/30 hover:border-green-400/60 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-green-500/25">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="aspect-video overflow-hidden relative">
+                                    <img src="src/tour1.jpg" alt="Tourism Website Echoes of India" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4">
+                                        <span class="px-3 py-1 bg-green-500 text-white text-xs rounded-full font-medium">Popular</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-green-300 transition-colors">Echoes of India - Tourism Platform</h3>
+                                    <p class="text-neutral-300 mb-4 leading-relaxed">
+                                        A comprehensive tourism website showcasing India's rich cultural heritage with interactive maps, curated itineraries, and immersive experiences.
+                                    </p>
+                                    <div class="mb-4">
+                                        <h4 class="text-sm font-medium text-green-300 mb-3">Tech Stack:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 text-xs rounded-full bg-green-500/20 text-green-300 border border-green-500/30">HTML5</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">CSS3</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">JavaScript</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">Node.js</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-sm text-green-300">✨ Hover for details</span>
+                                        <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                            <span class="text-white text-sm">→</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <div class="text-center h-full flex flex-col justify-center">
+                                    <h3 class="text-2xl font-bold mb-6 text-white">Echoes of India</h3>
+                                    <p class="text-white/90 mb-8 text-lg leading-relaxed">
+                                        Discover the magic of India through our interactive tourism platform. From ancient temples to modern cities, experience the diversity and beauty of Incredible India.
+                                    </p>
+                                    <div class="space-y-4">
+                                        <a href="#" class="block w-full px-6 py-3 bg-gradient-to-r from-green-500 to-blue-600 text-white font-semibold rounded-xl hover:from-green-600 hover:to-blue-700 transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+                                            <span class="flex items-center justify-center gap-2">
+                                                <span>🐙</span>
+                                                <span>View on GitHub</span>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="block w-full px-6 py-3 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-green-900 transition-all duration-300 transform hover:scale-105">
+                                            <span class="text-center">🚀 Live Demo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 - Full Width -->
+                    <div class="project-card group bg-gradient-to-br from-purple-900/40 to-pink-900/40 rounded-2xl overflow-hidden border border-purple-500/30 hover:border-purple-400/60 transition-all duration-500 hover:scale-105 hover:shadow-2xl hover:shadow-purple-500/25 md:col-span-2">
+                        <div class="project-card-inner">
+                            <div class="project-card-front">
+                                <div class="aspect-video overflow-hidden relative">
+                                    <img src="src/football 1.jpg" alt="Football Team Analysis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                                    <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"></div>
+                                    <div class="absolute bottom-4 left-4">
+                                        <span class="px-3 py-1 bg-purple-500 text-white text-xs rounded-full font-medium">Data Science</span>
+                                    </div>
+                                </div>
+                                <div class="p-6">
+                                    <h3 class="text-xl font-semibold mb-3 text-white group-hover:text-purple-300 transition-colors">Football Team Performance Analyzer</h3>
+                                    <p class="text-neutral-300 mb-4 leading-relaxed">
+                                        Advanced data analysis tool providing comprehensive insights into football team performance, player statistics, and comparative analysis using modern data science techniques.
+                                    </p>
+                                    <div class="mb-4">
+                                        <h4 class="text-sm font-medium text-purple-300 mb-3">Tech Stack:</h4>
+                                        <div class="flex flex-wrap gap-2">
+                                            <span class="px-3 py-1 text-xs rounded-full bg-purple-500/20 text-purple-300 border border-purple-500/30">Python</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-blue-500/20 text-blue-300 border border-blue-500/30">Pandas</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-green-500/20 text-green-300 border border-green-500/30">NumPy</span>
+                                            <span class="px-3 py-1 text-xs rounded-full bg-orange-500/20 text-orange-300 border border-orange-500/30">Matplotlib</span>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-center justify-between">
+                                        <span class="text-sm text-purple-300">✨ Hover for details</span>
+                                        <div class="w-8 h-8 bg-purple-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform">
+                                            <span class="text-white text-sm">→</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="project-card-back">
+                                <div class="text-center h-full flex flex-col justify-center">
+                                    <h3 class="text-2xl font-bold mb-6 text-white">Football Analytics Platform</h3>
+                                    <p class="text-white/90 mb-8 text-lg leading-relaxed">
+                                        Transform raw football data into actionable insights. Compare team performance, analyze player statistics, and make data-driven decisions in the beautiful game.
+                                    </p>
+                                    <div class="space-y-4">
+                                        <a href="#" class="block w-full px-6 py-3 bg-gradient-to-r from-purple-500 to-pink-600 text-white font-semibold rounded-xl hover:from-purple-600 hover:to-pink-700 transition-all duration-300 transform hover:scale-105 hover:shadow-lg">
+                                            <span class="flex items-center justify-center gap-2">
+                                                <span>🐙</span>
+                                                <span>View on GitHub</span>
+                                            </span>
+                                        </a>
+                                        <a href="#" class="block w-full px-6 py-3 border-2 border-white text-white font-semibold rounded-xl hover:bg-white hover:text-purple-900 transition-all duration-300 transform hover:scale-105">
+                                            <span class="text-center">🚀 Live Demo</span>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="py-24 md:py-32 border-t border-neutral-900 slide-in-left">
+            <h2 class="text-2xl md:text-3xl font-semibold">Latest Blog Posts</h2>
+            <p class="mt-4 text-neutral-300 max-w-2xl">Thoughts on technology, development, and my journey in software engineering.</p>
+            
+            <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <article class="glass rounded-xl p-6 hover:translate-y-[-4px] transition-all duration-300">
+                    <div class="flex items-center gap-2 text-sm text-neutral-400 mb-3">
+                        <span>📅</span>
+                        <span>Dec 15, 2024</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Getting Started with Python Data Analysis</h3>
+                    <p class="text-neutral-300 mb-4 line-clamp-3">
+                        A beginner's guide to using Python for data analysis, covering Pandas, NumPy, and basic visualization techniques.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-neutral-400">5 min read</span>
+                        <button class="text-indigo-400 hover:text-indigo-300 transition-colors" onclick="loadBlogPost('python-data-analysis')">
+                            Read More →
+                        </button>
+                    </div>
+                </article>
+
+                <article class="glass rounded-xl p-6 hover:translate-y-[-4px] transition-all duration-300">
+                    <div class="flex items-center gap-2 text-sm text-neutral-400 mb-3">
+                        <span>📅</span>
+                        <span>Dec 10, 2024</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Building Modern Web Apps with React</h3>
+                    <p class="text-neutral-300 mb-4 line-clamp-3">
+                        Exploring React hooks, modern state management, and best practices for building scalable web applications.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-neutral-400">8 min read</span>
+                        <button class="text-indigo-400 hover:text-indigo-300 transition-colors" onclick="loadBlogPost('react-web-apps')">
+                            Read More →
+                        </button>
+                    </div>
+                </article>
+
+                <article class="glass rounded-xl p-6 hover:translate-y-[-4px] transition-all duration-300">
+                    <div class="flex items-center gap-2 text-sm text-neutral-400 mb-3">
+                        <span>📅</span>
+                        <span>Dec 5, 2024</span>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">The Future of AI in Software Development</h3>
+                    <p class="text-neutral-300 mb-4 line-clamp-3">
+                        How artificial intelligence is transforming the way we write, debug, and maintain code in modern development.
+                    </p>
+                    <div class="flex items-center justify-between">
+                        <span class="text-sm text-neutral-400">6 min read</span>
+                        <button class="text-indigo-400 hover:text-indigo-300 transition-colors" onclick="loadBlogPost('ai-software-development')">
+                            Read More →
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Blog Post Modal -->
+            <div id="blogModal" class="fixed inset-0 bg-black/80 z-50 hidden">
+                <div class="flex items-center justify-center min-h-screen p-4">
+                    <div class="bg-neutral-900 rounded-xl max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+                        <div class="p-6 border-b border-neutral-800">
+                            <div class="flex items-center justify-between">
+                                <h3 id="blogModalTitle" class="text-2xl font-semibold">Blog Post Title</h3>
+                                <button onclick="closeBlogModal()" class="text-neutral-400 hover:text-white text-2xl">&times;</button>
+                            </div>
+                        </div>
+                        <div id="blogModalContent" class="p-6 prose prose-invert max-w-none">
+                            <!-- Blog content will be loaded here -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+                <!-- Testimonials Section -->
+        <section id="testimonials" class="py-24 md:py-32 border-t border-neutral-900 fade-in-up relative overflow-hidden">
+            <!-- Dynamic Background -->
+            <div class="absolute inset-0 -z-10">
+                <div class="absolute top-0 left-0 w-full h-full bg-gradient-to-br from-green-600/20 via-blue-600/20 to-purple-600/20"></div>
+                <div class="absolute top-10 right-20 w-24 h-24 bg-yellow-400/30 rounded-full blur-2xl animate-pulse"></div>
+                <div class="absolute bottom-10 left-20 w-32 h-32 bg-pink-400/30 rounded-full blur-2xl animate-bounce"></div>
+                <div class="absolute top-1/3 right-1/3 w-20 h-20 bg-cyan-400/30 rounded-full blur-2xl animate-spin" style="animation-duration: 15s;"></div>
+            </div>
+            
+            <div class="relative z-10">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-4 bg-gradient-to-r from-green-400 via-blue-400 to-purple-400 bg-clip-text text-transparent">What People Say About Me</h2>
+                <p class="text-center text-neutral-300 mb-12 max-w-3xl mx-auto">Discover what colleagues, professors, and industry professionals have to say about my work ethic, technical skills, and collaborative approach to software development.</p>
+                
+                <div class="relative max-w-5xl mx-auto">
+                    <div class="testimonial-carousel overflow-hidden">
+                        <div class="testimonial-track flex transition-transform duration-500 ease-in-out">
+                            <!-- Testimonial 1 -->
+                            <div class="testimonial-slide w-full flex-shrink-0 px-4 fade-in-up">
+                                <div class="bg-gradient-to-br from-blue-900/40 to-purple-900/40 rounded-2xl p-8 text-center border border-blue-500/30 hover:border-blue-400/60 transition-all duration-300 hover:scale-105">
+                                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-indigo-500 to-purple-600 rounded-full flex items-center justify-center text-white text-3xl shadow-lg">👨‍💼</div>
+                                    <blockquote class="text-xl text-neutral-200 mb-8 italic leading-relaxed">
+                                        "Shreyansh is an exceptional developer with a keen eye for detail. His projects demonstrate both technical skill and creative problem-solving abilities. What impresses me most is his ability to translate complex requirements into elegant, user-friendly solutions. He consistently shows initiative and a strong desire to learn and grow."
+                                    </blockquote>
+                                    <div class="text-center">
+                                        <h4 class="font-bold text-white text-lg mb-2">Prof. Rajesh Kumar</h4>
+                                        <p class="text-blue-300 text-sm font-medium">Computer Science Professor</p>
+                                        <p class="text-neutral-400 text-xs mt-1">Shri Vaishnav Vidyapeeth Vishwavidyalaya</p>
+                                    </div>
+                                    <div class="flex justify-center mt-6 space-x-1">
+                                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 2 -->
+                            <div class="testimonial-slide w-full flex-shrink-0 px-4 fade-in-up">
+                                <div class="bg-gradient-to-br from-green-900/40 to-blue-900/40 rounded-2xl p-8 text-center border border-green-500/30 hover:border-green-400/60 transition-all duration-300 hover:scale-105">
+                                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-green-500 to-blue-600 rounded-full flex items-center justify-center text-white text-3xl shadow-lg">👩‍💻</div>
+                                    <blockquote class="text-xl text-neutral-200 mb-8 italic leading-relaxed">
+                                        "Working with Shreyansh was a great experience. He consistently delivered high-quality code and was always eager to learn new technologies. His collaborative spirit and attention to detail made him an invaluable team member. I was particularly impressed by his ability to quickly adapt to new frameworks and his commitment to writing clean, maintainable code."
+                                    </blockquote>
+                                    <div class="text-center">
+                                        <h4 class="font-bold text-white text-lg mb-2">Priya Sharma</h4>
+                                        <p class="text-green-300 text-sm font-medium">Senior Full-Stack Developer</p>
+                                        <p class="text-neutral-400 text-xs mt-1">TechCorp Solutions</p>
+                                    </div>
+                                    <div class="flex justify-center mt-6 space-x-1">
+                                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 3 -->
+                            <div class="testimonial-slide w-full flex-shrink-0 px-4 fade-in-up">
+                                <div class="bg-gradient-to-br from-pink-900/40 to-orange-900/40 rounded-2xl p-8 text-center border border-pink-500/30 hover:border-pink-400/60 transition-all duration-300 hover:scale-105">
+                                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-pink-500 to-orange-600 rounded-full flex items-center justify-center text-white text-3xl shadow-lg">👨‍🎓</div>
+                                    <blockquote class="text-xl text-neutral-200 mb-8 italic leading-relaxed">
+                                        "Shreyansh's portfolio projects showcase his growth as a developer. His attention to user experience and clean code practices is impressive. I've seen him tackle complex problems with innovative solutions, and his ability to think outside the box while maintaining code quality is remarkable. He's definitely someone to watch in the tech industry."
+                                    </blockquote>
+                                    <div class="text-center">
+                                        <h4 class="font-bold text-white text-lg mb-2">Amit Patel</h4>
+                                        <p class="text-pink-300 text-sm font-medium">Tech Lead & Senior Architect</p>
+                                        <p class="text-neutral-400 text-xs mt-1">Innovation Labs</p>
+                                    </div>
+                                    <div class="flex justify-center mt-6 space-x-1">
+                                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Testimonial 4 -->
+                            <div class="testimonial-slide w-full flex-shrink-0 px-4 fade-in-up">
+                                <div class="bg-gradient-to-br from-purple-900/40 to-indigo-900/40 rounded-2xl p-8 text-center border border-purple-500/30 hover:border-purple-400/60 transition-all duration-300 hover:scale-105">
+                                    <div class="w-20 h-20 mx-auto mb-6 bg-gradient-to-br from-purple-500 to-indigo-600 rounded-full flex items-center justify-center text-white text-3xl shadow-lg">🚀</div>
+                                    <blockquote class="text-xl text-neutral-200 mb-8 italic leading-relaxed">
+                                        "As a mentor, I've watched Shreyansh evolve from a curious student to a skilled developer. His passion for technology is infectious, and his dedication to continuous learning is exemplary. He approaches every project with enthusiasm and creativity, always pushing the boundaries of what's possible. His future in software engineering is incredibly bright."
+                                    </blockquote>
+                                    <div class="text-center">
+                                        <h4 class="font-bold text-white text-lg mb-2">Dr. Sarah Johnson</h4>
+                                        <p class="text-purple-300 text-sm font-medium">Software Engineering Mentor</p>
+                                        <p class="text-neutral-400 text-xs mt-1">CodeAcademy Pro</p>
+                                    </div>
+                                    <div class="flex justify-center mt-6 space-x-1">
+                                        <span class="text-yellow-400">⭐⭐⭐⭐⭐</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Enhanced Carousel Navigation -->
+                    <div class="flex justify-center mt-10 space-x-4">
+                        <button class="carousel-dot w-4 h-4 rounded-full bg-neutral-600 hover:bg-blue-400 transition-all duration-300 active" data-slide="0"></button>
+                        <button class="carousel-dot w-4 h-4 rounded-full bg-neutral-600 hover:bg-green-400 transition-all duration-300" data-slide="1"></button>
+                        <button class="carousel-dot w-4 h-4 rounded-full bg-neutral-600 hover:bg-pink-400 transition-all duration-300" data-slide="2"></button>
+                        <button class="carousel-dot w-4 h-4 rounded-full bg-neutral-600 hover:bg-purple-400 transition-all duration-300" data-slide="3"></button>
+                    </div>
+                    
+                    <!-- Enhanced Navigation Arrows -->
+                    <button class="carousel-nav absolute left-4 top-1/2 transform -translate-y-1/2 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white p-3 rounded-full transition-all duration-300 hover:scale-110 shadow-lg" data-direction="prev">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path>
+                        </svg>
+                    </button>
+                    <button class="carousel-nav absolute right-4 top-1/2 transform -translate-y-1/2 bg-gradient-to-r from-green-600 to-blue-600 hover:from-green-700 hover:to-blue-700 text-white p-3 rounded-full transition-all duration-300 hover:scale-110 shadow-lg" data-direction="next">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience & Certifications -->
+        <section id="experience" class="py-24 md:py-32 border-t border-neutral-900 slide-in-right">
+            <h2 class="text-2xl md:text-3xl font-semibold">Experience & Certifications</h2>
+                      <div class="mt-8">
+              <!-- Experience Timeline -->
+              <div class="glass rounded-xl p-6 mb-8">
+                <h3 class="font-medium mb-6 flex items-center gap-2">
+                  <span class="text-2xl">🚀</span>
+                  <span>Career Journey</span>
+                </h3>
+                <div class="timeline relative">
+                  <div class="timeline-line absolute left-8 top-0 bottom-0 w-0.5 bg-gradient-to-b from-indigo-500 to-purple-600"></div>
+                  
+                  <div class="timeline-item relative pl-20 pb-8">
+                    <div class="timeline-dot absolute left-6 w-4 h-4 bg-indigo-500 rounded-full border-4 border-neutral-900"></div>
+                    <div class="timeline-content">
+                      <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-semibold text-white">Software Engineer (Projects)</h4>
+                        <span class="text-sm text-neutral-400 bg-neutral-800 px-2 py-1 rounded">2023 – Present</span>
+                      </div>
+                      <p class="text-neutral-300 text-sm">Built React/Tailwind apps, data tools in Python, and Node/Express APIs. Focused on creating user-centric solutions and learning modern development practices.</p>
+                      <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="px-2 py-1 text-xs rounded-md bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">React</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-green-500/20 text-green-300 border border-green-500/30">Python</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-blue-500/20 text-blue-300 border border-blue-500/30">Node.js</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="timeline-item relative pl-20 pb-8">
+                    <div class="timeline-dot absolute left-6 w-4 h-4 bg-purple-500 rounded-full border-4 border-neutral-900"></div>
+                    <div class="timeline-content">
+                      <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-semibold text-white">Student Developer</h4>
+                        <span class="text-sm text-neutral-400 bg-neutral-800 px-2 py-1 rounded">2022 – 2023</span>
+                      </div>
+                      <p class="text-neutral-300 text-sm">Started learning web development fundamentals, built first projects, and participated in coding competitions. Developed strong problem-solving skills.</p>
+                      <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="px-2 py-1 text-xs rounded-md bg-yellow-500/20 text-yellow-300 border border-yellow-500/30">HTML/CSS</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-blue-500/20 text-blue-300 border border-blue-500/30">JavaScript</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-green-500/20 text-green-300 border border-green-500/30">C++</span>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <div class="timeline-item relative pl-20">
+                    <div class="timeline-dot absolute left-6 w-4 h-4 bg-pink-500 rounded-full border-4 border-neutral-900"></div>
+                    <div class="timeline-content">
+                      <div class="flex items-center justify-between mb-2">
+                        <h4 class="font-semibold text-white">Computer Science Student</h4>
+                        <span class="text-sm text-neutral-400 bg-neutral-800 px-2 py-1 rounded">2020 – 2024</span>
+                      </div>
+                      <p class="text-neutral-300 text-sm">Pursuing B.Tech in Computer Science & Engineering. Learning core concepts, algorithms, data structures, and software engineering principles.</p>
+                      <div class="flex flex-wrap gap-2 mt-3">
+                        <span class="px-2 py-1 text-xs rounded-md bg-red-500/20 text-red-300 border border-red-500/30">Data Structures</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-blue-500/20 text-blue-300 border border-blue-500/30">Algorithms</span>
+                        <span class="px-2 py-1 text-xs rounded-md bg-green-500/20 text-green-300 border border-green-500/30">Database</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Certifications Grid -->
+              <div class="glass rounded-xl p-6">
+                <h3 class="font-medium mb-4 flex items-center gap-2">
+                  <span class="text-2xl">🏆</span>
+                  <span>Certifications & Achievements</span>
+                </h3>
+                <div class="grid md:grid-cols-2 gap-4">
+                  <div class="border border-neutral-800 rounded-lg p-4 bg-neutral-900/40 hover:bg-neutral-800/40 transition-colors fade-in-up">
+                    <div class="flex items-center gap-3">
+                      <span class="text-2xl">☁️</span>
+                      <div>
+                        <h4 class="font-medium text-white">IBM Cloud Training Program</h4>
+                        <p class="text-neutral-400 text-sm">With faculty experience</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="border border-neutral-800 rounded-lg p-4 bg-neutral-900/40 hover:bg-neutral-800/40 transition-colors fade-in-up">
+                    <div class="flex items-center gap-3">
+                      <span class="text-2xl">📊</span>
+                      <div>
+                        <h4 class="font-medium text-white">Google Business Intelligence Certificate</h4>
+                        <p class="text-neutral-400 text-sm">Completed all 3 courses</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="border border-neutral-800 rounded-lg p-4 bg-neutral-900/40 hover:bg-neutral-800/40 transition-colors fade-in-up">
+                    <div class="flex items-center gap-3">
+                      <span class="text-2xl">🏆</span>
+                      <div>
+                        <h4 class="font-medium text-white">Additional Certifications</h4>
+                        <p class="text-neutral-400 text-sm">See resume for full list</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="border border-neutral-800 rounded-lg p-4 bg-neutral-900/40 hover:bg-neutral-800/40 transition-colors fade-in-up">
+                    <div class="flex items-center gap-3">
+                      <span class="text-2xl">🎓</span>
+                      <div>
+                        <h4 class="font-medium text-white">Coursework & Achievements</h4>
+                        <p class="text-sm text-neutral-400">Curated learning path</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+        </section>
+
+        <!-- Daily Quote Section -->
+        <section id="daily-quote" class="py-16 border-t border-neutral-900">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="glass rounded-xl p-8 relative overflow-hidden">
+                    <div class="absolute inset-0 bg-gradient-to-r from-indigo-500/10 to-purple-500/10"></div>
+                    <div class="relative z-10">
+                        <div class="w-16 h-16 mx-auto mb-6 bg-gradient-to-br from-yellow-400 to-orange-500 rounded-full flex items-center justify-center text-white text-2xl">💭</div>
+                        <h3 class="text-xl font-semibold mb-4">Daily Inspiration</h3>
+                        <blockquote id="quote-text" class="text-lg text-neutral-300 mb-4 italic">
+                            "Loading your daily dose of motivation..."
+                        </blockquote>
+                        <p id="quote-author" class="text-neutral-400 mb-6">- Unknown</p>
+                        <button id="new-quote-btn" class="px-6 py-2 bg-gradient-to-r from-indigo-500 to-purple-600 text-white rounded-md hover:from-indigo-600 hover:to-purple-700 transition-all duration-300 transform hover:scale-105">
+                            <span class="flex items-center gap-2">
+                                <span>✨</span>
+                                <span>New Quote</span>
+                            </span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-24 md:py-32 border-t border-neutral-900 zoom-in">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-2xl md:text-3xl font-semibold text-center mb-12">Get In Touch</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-semibold">Contact Information</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-center gap-3">
+                                <span class="text-2xl">📧</span>
+                                <div>
+                                    <p class="font-medium">Email</p>
+                                    <a href="mailto:shreyanshgupta2020@gmail.com" class="text-neutral-300 hover:text-white transition-colors">
+                                        shreyanshgupta2020@gmail.com
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center gap-3">
+                                <span class="text-2xl">📱</span>
+                                <div>
+                                    <p class="font-medium">Phone</p>
+                                    <a href="tel:+917067611391" class="text-neutral-300 hover:text-white transition-colors">
+                                        +91-7067611391
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="pt-4">
+                            <h4 class="font-medium mb-3">Connect with me</h4>
+                            <div class="flex gap-4">
+                                <a href="https://www.linkedin.com/in/shreyansh-gupta-4863bb29a/" target="_blank" rel="noopener" class="flex items-center gap-2 px-3 py-2 rounded-md border border-neutral-700 hover:border-neutral-500 transition-all will-change-transform hover:-translate-y-0.5 hover:shadow hover:shadow-blue-500/20">
+                                    <span class="text-xl">💼</span>
+                                    <span>LinkedIn</span>
+                                </a>
+                                <a href="https://github.com/Moriarty2004" target="_blank" class="flex items-center gap-2 px-3 py-2 rounded-md border border-neutral-700 hover:border-neutral-500 transition-colors">
+                                    <span class="text-xl">🐙</span>
+                                    <span>GitHub</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="space-y-6">
+                        <h3 class="text-xl font-semibold">Send Message</h3>
+                        
+                        <form id="contactForm" class="space-y-4" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
+                            <input type="hidden" name="subject" value="New Portfolio Contact Message">
+                            
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Name *</label>
+                                <input name="name" required class="w-full px-3 py-2 rounded-md bg-neutral-900 border border-neutral-800 focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-colors" placeholder="Your name">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Email *</label>
+                                <input name="email" type="email" required class="w-full px-3 py-2 rounded-md bg-neutral-900 border border-neutral-800 focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-colors" placeholder="your.email@example.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-medium mb-2">Message *</label>
+                                <textarea name="message" required rows="5" class="w-full px-3 py-2 rounded-md bg-neutral-900 border border-neutral-800 focus:outline-none focus:border-neutral-600 focus:ring-1 focus:ring-neutral-600 transition-colors resize-none" placeholder="Your message..."></textarea>
+                            </div>
+                            
+                            <button type="submit" id="submitBtn" class="w-full px-4 py-2 rounded-md bg-white text-neutral-900 font-medium hover:bg-neutral-100 transition-colors">
+                                <span id="submitText">Send Message</span>
+                                <span id="submitSpinner" class="hidden">Sending...</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="border-t border-neutral-900 py-6 text-center text-sm text-neutral-400">
+        © 2025 Shreyansh Gupta
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top glass rounded-full p-3 text-white hover:scale-110 transition-all duration-300">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18"></path>
+        </svg>
+    </button>
+
+    <!-- Chatbot Widget -->
+    <div class="chatbot-widget">
+        <button id="chatbotToggle" class="chatbot-toggle">
+            <span>🤖</span>
+        </button>
+        <div id="chatbotPanel" class="hidden mt-4 bg-neutral-900 rounded-xl p-4 w-80 shadow-2xl border border-neutral-800">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="font-semibold">AI Assistant</h3>
+                <button onclick="toggleChatbot()" class="text-neutral-400 hover:text-white">&times;</button>
+            </div>
+            <div class="space-y-3">
+                <p class="text-sm text-neutral-300">Coming soon! This will be an AI-powered assistant to help visitors learn more about my work.</p>
+                <div class="text-center py-4">
+                    <span class="text-2xl">🚀</span>
+                    <p class="text-sm text-neutral-400 mt-2">AI Integration in Progress</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alert Container -->
+    <div id="alertContainer"></div>
+
+    <script>
+        // Enhanced scroll animations with intersection observer
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all animated sections
+        document.querySelectorAll('.fade-in-up, .slide-in-left, .slide-in-right, .zoom-in').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Smooth scrolling for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Animate skill bars when in view
+        const skillObserver = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const el = entry.target;
+              const target = el.getAttribute('data-target');
+              if (target) el.style.width = target + '%';
+              obs.unobserve(el);
+            }
+          })
+        }, { threshold: 0.4 });
+        document.querySelectorAll('.skill-bar').forEach(el => skillObserver.observe(el));
+
+        // Enhanced theme toggle with smooth transitions
+        const themeToggle = document.getElementById('themeToggle');
+        themeToggle?.addEventListener('click', () => {
+            const isDark = document.documentElement.classList.toggle('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            window.setTheme(isDark);
+        });
+
+        // Back to top button functionality
+        const backToTop = document.getElementById('backToTop');
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        backToTop?.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Chatbot toggle functionality
+        const chatbotToggle = document.getElementById('chatbotToggle');
+        const chatbotPanel = document.getElementById('chatbotPanel');
+        
+        function toggleChatbot() {
+            chatbotPanel.classList.toggle('hidden');
+        }
+        
+        chatbotToggle?.addEventListener('click', toggleChatbot);
+        window.toggleChatbot = toggleChatbot;
+
+        // Typing animation for hero section
+        document.addEventListener('DOMContentLoaded', function() {
+            if (typeof Typed !== 'undefined') {
+                new Typed('#typing-text', {
+                    strings: [
+                        'Building modern web apps with creativity & code',
+                        'Passionate about software engineering',
+                        'Creating innovative solutions',
+                        'Always learning, always growing'
+                    ],
+                    typeSpeed: 50,
+                    backSpeed: 30,
+                    backDelay: 2000,
+                    loop: true,
+                    showCursor: false
+                });
+            }
+        });
+
+        // Blog functionality
+        const blogPosts = {
+            'python-data-analysis': {
+                title: 'Getting Started with Python Data Analysis',
+                content: `
+                    # Getting Started with Python Data Analysis
+
+                    Data analysis is becoming increasingly important in today's data-driven world. Python has emerged as the go-to language for data analysis due to its simplicity and powerful libraries.
+
+                    ## Why Python for Data Analysis?
+
+                    Python offers several advantages:
+                    - **Easy to learn**: Clean, readable syntax
+                    - **Rich ecosystem**: Extensive libraries for data manipulation
+                    - **Community support**: Large, active community
+                    - **Integration**: Works well with other tools and databases
+
+                    ## Essential Libraries
+
+                    ### Pandas
+                    Pandas is the foundation of data manipulation in Python. It provides data structures for efficiently storing large datasets and tools for data analysis.
+
+                    \`\`\`python
+                    import pandas as pd
+                    
+                    # Read CSV file
+                    df = pd.read_csv('data.csv')
+                    
+                    # Basic operations
+                    print(df.head())
+                    print(df.describe())
+                    \`\`\`
+
+                    ### NumPy
+                    NumPy provides support for large, multi-dimensional arrays and matrices, along with a collection of high-level mathematical functions.
+
+                    \`\`\`python
+                    import numpy as np
+                    
+                    # Create arrays
+                    arr = np.array([1, 2, 3, 4, 5])
+                    print(arr.mean())
+                    print(arr.std())
+                    \`\`\`
+
+                    ## Getting Started
+
+                    1. Install Python and required libraries
+                    2. Set up your development environment
+                    3. Start with simple data exploration
+                    4. Practice with real datasets
+
+                    The journey to becoming proficient in data analysis starts with understanding these fundamentals. Happy coding!
+                `
+            },
+            'react-web-apps': {
+                title: 'Building Modern Web Apps with React',
+                content: `
+                    # Building Modern Web Apps with React
+
+                    React has revolutionized how we build user interfaces. Its component-based architecture and virtual DOM make it an excellent choice for modern web applications.
+
+                    ## React Fundamentals
+
+                    React is built around components - reusable pieces of UI that can be composed together to create complex interfaces.
+
+                    ### Functional Components
+                    Modern React uses functional components with hooks:
+
+                    \`\`\`jsx
+                    import React, { useState, useEffect } from 'react';
+                    
+                    function Counter() {
+                        const [count, setCount] = useState(0);
+                        
+                        useEffect(() => {
+                            document.title = \`Count: \${count}\`;
+                        }, [count]);
+                        
+                        return (
+                            <div>
+                                <p>Count: {count}</p>
+                                <button onClick={() => setCount(count + 1)}>
+                                    Increment
+                                </button>
+                            </div>
+                        );
+                    }
+                    \`\`\`
+
+                    ## Best Practices
+
+                    - Use functional components and hooks
+                    - Keep components small and focused
+                    - Implement proper error boundaries
+                    - Optimize performance with React.memo and useMemo
+                    - Follow consistent naming conventions
+
+                    React continues to evolve, making it an exciting technology to work with!
+                `
+            },
+            'ai-software-development': {
+                title: 'The Future of AI in Software Development',
+                content: `
+                    # The Future of AI in Software Development
+
+                    Artificial Intelligence is transforming software development in unprecedented ways. From code generation to debugging, AI tools are becoming indispensable for developers.
+
+                    ## Current AI Tools
+
+                    ### GitHub Copilot
+                    GitHub Copilot uses AI to suggest code completions, helping developers write code faster and with fewer errors.
+
+                    ### ChatGPT for Code
+                    Large language models can now understand code context and provide intelligent suggestions for problem-solving.
+
+                    ## Impact on Development
+
+                    **Pros:**
+                    - Faster development cycles
+                    - Reduced debugging time
+                    - Better code quality
+                    - Automated testing
+
+                    **Challenges:**
+                    - Over-reliance on AI
+                    - Security concerns
+                    - Need for human oversight
+                    - Learning curve for new tools
+
+                    ## The Future
+
+                    AI will continue to evolve, becoming more sophisticated in understanding context and generating higher-quality code. However, human developers will remain essential for:
+                    - Understanding business requirements
+                    - Making architectural decisions
+                    - Ensuring code quality and security
+                    - Creative problem-solving
+
+                    The key is finding the right balance between AI assistance and human expertise.
+                `
+            }
+        };
+
+        function loadBlogPost(postId) {
+            const post = blogPosts[postId];
+            if (post) {
+                document.getElementById('blogModalTitle').textContent = post.title;
+                document.getElementById('blogModalContent').innerHTML = marked.parse(post.content);
+                document.getElementById('blogModal').classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeBlogModal() {
+            document.getElementById('blogModal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Close modal on outside click
+        document.getElementById('blogModal')?.addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeBlogModal();
+            }
+        });
+
+        // Contact form handling with Web3Forms
+        const contactForm = document.getElementById('contactForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const submitText = document.getElementById('submitText');
+        const submitSpinner = document.getElementById('submitSpinner');
+
+        function showAlert(message, type = 'success') {
+            const alert = document.createElement('div');
+            alert.className = `alert ${type} show`;
+            alert.textContent = message;
+            
+            document.getElementById('alertContainer').appendChild(alert);
+            
+            setTimeout(() => {
+                alert.classList.remove('show');
+                setTimeout(() => alert.remove(), 300);
+            }, 3000);
+        }
+
+        contactForm?.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            // Show loading state
+            submitText.classList.add('hidden');
+            submitSpinner.classList.remove('hidden');
+            submitBtn.disabled = true;
+            
+            try {
+                const formData = new FormData(this);
+                const response = await fetch(this.action, {
+                    method: 'POST',
+                    body: formData
+                });
+                
+                if (response.ok) {
+                    showAlert('Message sent successfully! I\'ll get back to you soon.', 'success');
+                    this.reset();
+                } else {
+                    throw new Error('Failed to send message');
+                }
+            } catch (error) {
+                showAlert('Failed to send message. Please try again or contact me directly.', 'error');
+            } finally {
+                // Reset button state
+                submitText.classList.remove('hidden');
+                submitSpinner.classList.add('hidden');
+                submitBtn.disabled = false;
+            }
+        });
+
+        // Enhanced scroll-triggered animations
+        const scrollObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                }
+            });
+        }, { threshold: 0.2 });
+
+        // Observe all animated elements
+        document.querySelectorAll('.fade-in-up, .slide-in-left, .slide-in-right, .zoom-in').forEach(el => {
+            scrollObserver.observe(el);
+        });
+
+        // Initialize 3D skill icons with Three.js (if available)
+        if (typeof THREE !== 'undefined') {
+            // Create simple 3D icons for skills
+            const skillIcons = document.querySelectorAll('.skill-icon-3d');
+            skillIcons.forEach((icon, index) => {
+                icon.addEventListener('mouseenter', () => {
+                    icon.style.transform = `rotateY(${180 + index * 45}deg) rotateX(10deg) scale(1.2)`;
+                });
+                
+                icon.addEventListener('mouseleave', () => {
+                    icon.style.transform = 'rotateY(0deg) rotateX(0deg) scale(1)';
+                });
+            });
+        }
+
+        // Fun Facts Counter Animation
+        function animateCounters() {
+            const counters = document.querySelectorAll('.counter-display');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        const target = parseInt(counter.getAttribute('data-target'));
+                        const duration = 2000; // 2 seconds
+                        const step = target / (duration / 16); // 60fps
+                        let current = 0;
+                        
+                        const timer = setInterval(() => {
+                            current += step;
+                            if (current >= target) {
+                                current = target;
+                                clearInterval(timer);
+                            }
+                            counter.textContent = Math.floor(current);
+                        }, 16);
+                        
+                        observer.unobserve(counter);
+                    }
+                });
+            }, { threshold: 0.5 });
+            
+            counters.forEach(counter => observer.observe(counter));
+        }
+
+        // Testimonial Carousel
+        class TestimonialCarousel {
+            constructor() {
+                this.currentSlide = 0;
+                this.totalSlides = 4; // Updated to 4 testimonials
+                this.track = document.querySelector('.testimonial-track');
+                this.dots = document.querySelectorAll('.carousel-dot');
+                this.prevBtn = document.querySelector('[data-direction="prev"]');
+                this.nextBtn = document.querySelector('[data-direction="next"]');
+                
+                this.init();
+            }
+            
+            init() {
+                this.prevBtn?.addEventListener('click', () => this.prevSlide());
+                this.nextBtn?.addEventListener('click', () => this.nextSlide());
+                
+                this.dots.forEach((dot, index) => {
+                    dot.addEventListener('click', () => this.goToSlide(index));
+                });
+                
+                // Auto-play
+                setInterval(() => this.nextSlide(), 6000); // Increased to 6 seconds
+            }
+            
+            goToSlide(index) {
+                this.currentSlide = index;
+                this.updateCarousel();
+            }
+            
+            nextSlide() {
+                this.currentSlide = (this.currentSlide + 1) % this.totalSlides;
+                this.updateCarousel();
+            }
+            
+            prevSlide() {
+                this.currentSlide = (this.currentSlide - 1 + this.totalSlides) % this.totalSlides;
+                this.updateCarousel();
+            }
+            
+            updateCarousel() {
+                const translateX = -(this.currentSlide * 100); // Fixed to 100% for full-width slides
+                this.track.style.transform = `translateX(${translateX}%)`;
+                
+                // Update dots with enhanced styling
+                this.dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === this.currentSlide);
+                    // Add color-specific hover effects
+                    if (index === 0) dot.classList.add('hover:bg-blue-400');
+                    else if (index === 1) dot.classList.add('hover:bg-green-400');
+                    else if (index === 2) dot.classList.add('hover:bg-pink-400');
+                    else if (index === 3) dot.classList.add('hover:bg-purple-400');
+                });
+            }
+        }
+
+        // Daily Quote Generator
+        class QuoteGenerator {
+            constructor() {
+                this.quotes = [
+                    { text: "The only way to do great work is to love what you do.", author: "Steve Jobs" },
+                    { text: "Code is like humor. When you have to explain it, it's bad.", author: "Cory House" },
+                    { text: "Programming isn't about what you know; it's about what you can figure out.", author: "Chris Pine" },
+                    { text: "The best error message is the one that never shows up.", author: "Thomas Fuchs" },
+                    { text: "First, solve the problem. Then, write the code.", author: "John Johnson" },
+                    { text: "Any fool can write code that a computer can understand. Good programmers write code that humans can understand.", author: "Martin Fowler" },
+                    { text: "The most damaging phrase in the language is 'We've always done it this way.'", author: "Grace Hopper" },
+                    { text: "Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code.", author: "Dan Salomon" }
+                ];
+                
+                this.currentQuote = 0;
+                this.init();
+            }
+            
+            init() {
+                this.displayQuote();
+                document.getElementById('new-quote-btn')?.addEventListener('click', () => this.getNewQuote());
+            }
+            
+            displayQuote() {
+                const quote = this.quotes[this.currentQuote];
+                document.getElementById('quote-text').textContent = `"${quote.text}"`;
+                document.getElementById('quote-author').textContent = `- ${quote.author}`;
+            }
+            
+            getNewQuote() {
+                this.currentQuote = (this.currentQuote + 1) % this.quotes.length;
+                this.displayQuote();
+                
+                // Add some animation
+                const quoteText = document.getElementById('quote-text');
+                quoteText.style.opacity = '0';
+                quoteText.style.transform = 'translateY(20px)';
+                
+                setTimeout(() => {
+                    this.displayQuote();
+                    quoteText.style.transition = 'all 0.5s ease';
+                    quoteText.style.opacity = '1';
+                    quoteText.style.transform = 'translateY(0)';
+                }, 200);
+            }
+        }
+
+        // Logo Easter Egg
+        function initLogoEasterEgg() {
+            const logo = document.getElementById('logo');
+            let clickCount = 0;
+            let clickTimer;
+            
+            logo?.addEventListener('click', (e) => {
+                e.preventDefault();
+                clickCount++;
+                
+                if (clickCount === 1) {
+                    clickTimer = setTimeout(() => {
+                        clickCount = 0;
+                    }, 1000);
+                } else if (clickCount === 2) {
+                    clearTimeout(clickTimer);
+                    clickCount = 0;
+                    
+                    // Trigger easter egg animation
+                    logo.classList.add('logo-easter-egg');
+                    
+                    // Add some fun effects
+                    document.body.style.background = 'linear-gradient(45deg, #ff6b6b, #4ecdc4, #45b7d1, #96ceb4)';
+                    document.body.style.backgroundSize = '400% 400%';
+                    document.body.style.animation = 'gradientShift 3s ease infinite';
+                    
+                    setTimeout(() => {
+                        logo.classList.remove('logo-easter-egg');
+                        document.body.style.background = '';
+                        document.body.style.backgroundSize = '';
+                        document.body.style.animation = '';
+                    }, 3000);
+                }
+            });
+        }
+
+        // Add gradient shift animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes gradientShift {
+                0% { background-position: 0% 50%; }
+                50% { background-position: 100% 50%; }
+                100% { background-position: 0% 50%; }
+            }
+        `;
+        document.head.appendChild(style);
+
+        // Performance Monitoring
+        function measurePerformance() {
+            if ('performance' in window) {
+                window.addEventListener('load', () => {
+                    setTimeout(() => {
+                        const perfData = performance.getEntriesByType('navigation')[0];
+                        console.log('Portfolio Load Time:', perfData.loadEventEnd - perfData.loadEventStart, 'ms');
+                        
+                        // Report to analytics if needed
+                        if (perfData.loadEventEnd - perfData.loadEventStart > 3000) {
+                            console.warn('Portfolio took longer than 3 seconds to load');
+                        }
+                    }, 0);
+                });
+            }
+        }
+
+        // Lazy Loading for Images
+        function initLazyLoading() {
+            const images = document.querySelectorAll('img[data-src]');
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        img.src = img.dataset.src;
+                        img.classList.remove('lazy');
+                        observer.unobserve(img);
+                    }
+                });
+            });
+            
+            images.forEach(img => imageObserver.observe(img));
+        }
+
+        // Service Worker Registration for PWA capabilities
+        function registerServiceWorker() {
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(registration => console.log('SW registered'))
+                    .catch(error => console.log('SW registration failed'));
+            }
+        }
+
+        // Initialize project card interactions
+        function initProjectCards() {
+            const projectCards = document.querySelectorAll('.project-card');
+            
+            projectCards.forEach(card => {
+                // Add click event for mobile devices and fallback
+                card.addEventListener('click', function(e) {
+                    const back = this.querySelector('.project-card-back');
+                    const front = this.querySelector('.project-card-front');
+                    
+                    if (window.innerWidth <= 768) {
+                        // Mobile: toggle mobile-active class
+                        this.classList.toggle('mobile-active');
+                        console.log('Mobile card toggled');
+                    } else {
+                        // Desktop: use CSS hover (automatic)
+                        console.log('Desktop hover effect active');
+                    }
+                });
+                
+                // Add touch events for better mobile support
+                let startX = 0;
+                let startY = 0;
+                
+                card.addEventListener('touchstart', function(e) {
+                    startX = e.touches[0].clientX;
+                    startY = e.touches[0].clientY;
+                });
+                
+                card.addEventListener('touchend', function(e) {
+                    const endX = e.changedTouches[0].clientX;
+                    const endY = e.changedTouches[0].clientY;
+                    const diffX = Math.abs(startX - endX);
+                    const diffY = Math.abs(startY - endY);
+                    
+                    // If it's a tap (not a swipe)
+                    if (diffX < 10 && diffY < 10) {
+                        this.classList.toggle('mobile-active');
+                    }
+                });
+                
+                // Add keyboard support for accessibility
+                card.addEventListener('keydown', function(e) {
+                    if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        this.classList.toggle('mobile-active');
+                    }
+                });
+                
+                // Make cards focusable for keyboard navigation
+                card.setAttribute('tabindex', '0');
+                card.setAttribute('role', 'button');
+                card.setAttribute('aria-label', 'Click to see project details');
+                
+                // Debug logging
+                console.log('Project card initialized:', card);
+            });
+            
+            console.log(`Initialized ${projectCards.length} project cards`);
+        }
+        
+        // Initialize all features when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            // Performance monitoring
+            measurePerformance();
+            
+            // Initialize existing features
+            if (typeof Typed !== 'undefined') {
+                new Typed('#typing-text', {
+                    strings: [
+                        'Building modern web apps with creativity & code',
+                        'Passionate about software engineering',
+                        'Creating innovative solutions',
+                        'Always learning, always growing'
+                    ],
+                    typeSpeed: 50,
+                    backSpeed: 30,
+                    backDelay: 2000,
+                    loop: true,
+                    showCursor: false
+                });
+            }
+            
+            // Initialize new features
+            animateCounters();
+            new TestimonialCarousel();
+            new QuoteGenerator();
+            initLogoEasterEgg();
+            initLazyLoading();
+            initProjectCards(); // Initialize project cards
+            
+            // Register service worker
+            registerServiceWorker();
+            
+            // Add loading completion indicator
+            document.body.classList.add('loaded');
+            
+            // Test project cards functionality
+            setTimeout(() => {
+                const projectCards = document.querySelectorAll('.project-card');
+                console.log('🎯 Project Cards Status:', {
+                    total: projectCards.length,
+                    working: projectCards.length > 0,
+                    message: 'Hover over or click on project cards to see details!'
+                });
+                
+                // Add a simple test flip to the first card
+                if (projectCards.length > 0) {
+                    console.log('✅ First project card found and ready for interaction');
+                }
+            }, 1000);
+        });
+
+        // Add loading styles
+        const loadingStyle = document.createElement('style');
+        loadingStyle.textContent = `
+            body:not(.loaded) {
+                opacity: 0;
+                transition: opacity 0.5s ease;
+            }
+            body.loaded {
+                opacity: 1;
+            }
+        `;
+        document.head.appendChild(loadingStyle);
+    </script>
+    <script>
+        // About 3D Avatar using Three.js with GLTFLoader (falls back to sphere)
+        (function(){
+            function initAboutAvatar() {
+                const canvas = document.getElementById('aboutAvatarCanvas');
+                if (!canvas || typeof THREE === 'undefined') return;
+                const width = canvas.clientWidth;
+                const height = canvas.clientHeight;
+                const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+                renderer.setSize(width, height, false);
+
+                const scene = new THREE.Scene();
+                const camera = new THREE.PerspectiveCamera(35, width / height, 0.1, 100);
+                camera.position.z = 6;
+
+                // Lights
+                const ambient = new THREE.AmbientLight(0xffffff, 0.6);
+                scene.add(ambient);
+                const dir = new THREE.DirectionalLight(0x88aaff, 0.8);
+                dir.position.set(5, 5, 5);
+                scene.add(dir);
+
+                const group = new THREE.Group();
+                scene.add(group);
+                let modelLoaded = false;
+                let mesh = null;
+
+                // Try to load GLB model at src/avatar.glb if present
+                try {
+                    if (THREE.GLTFLoader) {
+                        const loader = new THREE.GLTFLoader();
+                        loader.load('src/avatar.glb', (gltf) => {
+                            const model = gltf.scene;
+                            model.traverse((child) => {
+                                if (child.isMesh) {
+                                    child.castShadow = false;
+                                    child.receiveShadow = false;
+                                }
+                            });
+                            const box = new THREE.Box3().setFromObject(model);
+                            const size = new THREE.Vector3();
+                            box.getSize(size);
+                            const scale = 2.2 / Math.max(size.x, size.y, size.z);
+                            model.scale.setScalar(scale);
+                            const center = new THREE.Vector3();
+                            box.getCenter(center);
+                            model.position.sub(center.multiplyScalar(scale));
+                            group.add(model);
+                            modelLoaded = true;
+                        }, undefined, (err) => {
+                            console.warn('GLB load failed, using fallback sphere.', err);
+                        });
+                    }
+                } catch (e) {
+                    console.warn('GLTFLoader not available, using fallback sphere.');
+                }
+
+                // Fallback sphere (shown until model loads)
+                const fallbackGeometry = new THREE.SphereGeometry(1.2, 64, 64);
+                const fallbackMaterial = new THREE.MeshStandardMaterial({ color: 0x7c3aed, metalness: 0.2, roughness: 0.25 });
+                mesh = new THREE.Mesh(fallbackGeometry, fallbackMaterial);
+                group.add(mesh);
+
+                // Halo ring
+                const ringGeo = new THREE.TorusGeometry(1.6, 0.03, 32, 256);
+                const ringMat = new THREE.MeshBasicMaterial({ color: 0x93c5fd, transparent: true, opacity: 0.6 });
+                const ring = new THREE.Mesh(ringGeo, ringMat);
+                ring.rotation.x = Math.PI / 2.5;
+                group.add(ring);
+
+                const targetRotation = { x: 0, y: 0 };
+                let mouseX = 0, mouseY = 0;
+
+                function onPointerMove(e){
+                    const rect = canvas.getBoundingClientRect();
+                    const x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+                    const y = ((e.clientY - rect.top) / rect.height) * 2 - 1;
+                    mouseX = x; mouseY = y;
+                    targetRotation.y = x * 0.5;
+                    targetRotation.x = -y * 0.3;
+                }
+                canvas.addEventListener('mousemove', onPointerMove);
+                canvas.addEventListener('touchmove', (e) => {
+                    if (!e.touches[0]) return;
+                    onPointerMove({ clientX: e.touches[0].clientX, clientY: e.touches[0].clientY });
+                }, { passive: true });
+
+                function onResize(){
+                    const w = canvas.clientWidth;
+                    const h = canvas.clientHeight;
+                    renderer.setSize(w, h, false);
+                    camera.aspect = w / h;
+                    camera.updateProjectionMatrix();
+                }
+                window.addEventListener('resize', onResize);
+
+                function animate(){
+                    requestAnimationFrame(animate);
+                    group.rotation.y += (targetRotation.y - group.rotation.y) * 0.06;
+                    group.rotation.x += (targetRotation.x - group.rotation.x) * 0.06;
+                    if (!modelLoaded && mesh) mesh.rotation.y += 0.005;
+                    renderer.render(scene, camera);
+                }
+                animate();
+            }
+
+            document.addEventListener('DOMContentLoaded', function(){
+                // Ensure GLTFLoader is available; dynamically add if not
+                if (typeof THREE !== 'undefined' && !THREE.GLTFLoader) {
+                    const script = document.createElement('script');
+                    script.src = 'https://unpkg.com/three@0.158.0/examples/js/loaders/GLTFLoader.js';
+                    script.async = true;
+                    script.onload = initAboutAvatar;
+                    document.body.appendChild(script);
+                } else {
+                    initAboutAvatar();
+                }
+            });
+        })();
+    </script>
+    <script>
+        (function() {
+            const script = document.createElement('script');
+            script.src = 'https://cdn.jsdelivr.net/npm/tsparticles-engine@2/tsparticles.engine.min.js';
+            script.async = true;
+            script.onload = () => {
+                const bundle = document.createElement('script');
+                bundle.src = 'https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js';
+                bundle.async = true;
+                bundle.onload = initParticles;
+                document.body.appendChild(bundle);
+            };
+            document.body.appendChild(script);
+
+            function getThemeColors() {
+                const isLight = document.body.classList.contains('light-mode');
+                return {
+                    dot: isLight ? '#0a0a0a' : '#ffffff',
+                    link: isLight ? '#334155' : '#64748b'
+                };
+            }
+
+            function initParticles() {
+                const colors = getThemeColors();
+                if (window.tsParticles && document.getElementById('tsparticles')) {
+                    window.tsParticles.load({ id: 'tsparticles', options: {
+                        background: { color: { value: 'transparent' } },
+                        fpsLimit: 60,
+                        detectRetina: true,
+                        fullScreen: { enable: false },
+                        interactivity: {
+                            detectsOn: 'window',
+                            events: {
+                                onHover: { enable: true, mode: ['connect','attract'] },
+                                onClick: { enable: false, mode: [] },
+                                resize: true
+                            },
+                            modes: {
+                                connect: { distance: 120, links: { opacity: 0.4 }, radius: 120 },
+                                attract: { distance: 150, duration: 0.2, factor: 2 }
+                            }
+                        },
+                        particles: {
+                            number: { value: 80, density: { enable: true, area: 900 } },
+                            color: { value: colors.dot },
+                            shape: { type: 'circle' },
+                            opacity: { value: 0.7 },
+                            size: { value: { min: 1, max: 3 } },
+                            links: {
+                                enable: true,
+                                color: colors.link,
+                                distance: 140,
+                                opacity: 0.3,
+                                width: 1
+                            },
+                            move: {
+                                enable: true,
+                                speed: 1.2,
+                                direction: 'none',
+                                outModes: { default: 'out' },
+                                random: false,
+                                straight: false
+                            }
+                        }
+                    }});
+                }
+            }
+
+            function refreshParticlesTheme() {
+                const colors = getThemeColors();
+                const container = window.tsParticles?.domItem(0);
+                if (!container) return;
+                container.options.particles.color.value = colors.dot;
+                container.options.particles.links.color = colors.link;
+                container.refresh();
+            }
+
+            document.addEventListener('DOMContentLoaded', function() {
+                // Theme toggle behavior + persistence + icon swap
+                const toggle = document.getElementById('themeToggle');
+                const icon = document.getElementById('themeIcon');
+
+                function applyTheme(isDark) {
+                    window.setTheme?.(isDark);
+                    localStorage.setItem('theme', isDark ? 'dark' : 'light');
+                    if (icon) icon.textContent = isDark ? '🌙' : '☀️';
+                    refreshParticlesTheme();
+                }
+
+                // Initialize icon based on current theme
+                const isDark = !document.body.classList.contains('light-mode');
+                if (icon) icon.textContent = isDark ? '🌙' : '☀️';
+
+                toggle?.addEventListener('click', () => {
+                    const nowDark = document.body.classList.contains('light-mode');
+                    applyTheme(nowDark);
+                });
+
+                // Initialize particles after DOM ready (in case scripts already loaded)
+                if (window.tsParticles?.engine || window.tsParticles?.load) {
+                    initParticles();
+                }
+            });
+
+            // Also observe theme class changes (in case theme changes elsewhere)
+            const observer = new MutationObserver((mutations) => {
+                for (const m of mutations) {
+                    if (m.type === 'attributes' && m.attributeName === 'class') {
+                        refreshParticlesTheme();
+                    }
+                }
+            });
+            observer.observe(document.body, { attributes: true });
+        })();
+    </script>
+</body>
+</html>
